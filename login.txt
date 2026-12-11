@@ -1,3 +1,1 @@
-User login module
-Login authentication enabled
-New login validation
+login authentication by Developer 1
